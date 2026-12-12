@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+itsdangerous
+nh3
+markdown
+mammoth
+pytest
+httpx
