@@ -5,6 +5,12 @@ A lightweight collaborative document editor, built for the Ajaia AI-Native Full 
 **Live app:** https://mini-docs-d7b8.onrender.com  (free hosting: the first request after idle can take about a minute)
 **Walkthrough video:** see `walkthrough-video.txt`
 
+## Screenshots
+
+![Document list](screenshots/01-document-list.png)
+![Editor](screenshots/02-editor.png)
+![Share dialog](screenshots/03-share-dialog.png)
+
 ## What it does
 
 - Create, rename, edit, autosave and reopen documents

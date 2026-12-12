@@ -14,7 +14,7 @@
 | AI workflow note | `AI_WORKFLOW.md` |
 | This file | `SUBMISSION.md` |
 | Video link as a text file | `walkthrough-video.txt` |
-| Screenshots | `screenshots/` [add 2 or 3: document list, editor, share dialog] |
+| Screenshots | `screenshots/` |
 
 ## Test accounts
 
