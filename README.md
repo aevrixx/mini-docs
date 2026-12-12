@@ -2,7 +2,7 @@
 
 A lightweight collaborative document editor, built for the Ajaia AI-Native Full Stack Developer assignment.
 
-**Live app:** `<PASTE LIVE URL>`  (free hosting: the first request after idle can take about a minute)
+**Live app:** https://mini-docs-d7b8.onrender.com  (free hosting: the first request after idle can take about a minute)
 **Walkthrough video:** see `walkthrough-video.txt`
 
 ## What it does

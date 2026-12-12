@@ -1,7 +1,7 @@
 # Submission
 
 **Candidate:** Michael Twumasi Nkansah
-**Live app:** `<PASTE LIVE URL>`
+**Live app:** https://mini-docs-d7b8.onrender.com
 **Walkthrough video:** `<PASTE VIDEO URL>` (also in `walkthrough-video.txt`)
 
 ## What is included
